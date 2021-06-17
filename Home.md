@@ -2,7 +2,7 @@
 
 This wiki covers the translation between the intention of the application and the technical implementation. 
 
-Expert Consultation - a summary
+[Expert Consultation - a summary](https://github.com/code4romania/expert-consultation-backend/wiki/Expert-Consultation---a-summary)
 
 User types and user roles
 
