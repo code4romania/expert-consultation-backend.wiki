@@ -1,0 +1,9 @@
+Expert Consultation is an application meant to be used by public institutions, in order to form them to send pieces of legislation to groups to experts, and receive the opinions and feedback of those experts, structured both as comments attached to the initial piece of legislation and also as a new piece of legislation re-written in order to incorporate the opinions of the experts. 
+
+Expert Consultation is meant to be deployed inside the infrastructure of a public institution, and exposed to the Internet on a subdomain of the main domain of the institution. 
+
+The public institution will designate several people as administrators of Expert Consultation. 
+
+In preparation for consulting with experts, the administrator must create user groups inside the platform. Each group will be used in order to gather the experts from within one NGO or association under a common entity within Expert Consultation. Each group will have a group administrator, designated by the platform administrator. 
+
+The first step in order to start a consultation process is for the administrator to create a new piece of legislation. Inside Expert Consultation, the administrator will create the piece of legislation block by block. One block for the title, one block for the second title, one for the chapter title, one for the content and so forth. Breaking down a piece of legislation into blocks allows the expert to attach their comments to one well-defined part of the legislation and also allows them to, at the end of the consultation process, re-create the piece of legislation taking into account all the comments.
