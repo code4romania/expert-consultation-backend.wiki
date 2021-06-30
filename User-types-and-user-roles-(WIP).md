@@ -1,3 +1,9 @@
+Every single type of user can:
+
+* recover their own password
+* delete their account
+
+
 **Platform administrator**
 
 * can create user groups (which correspond to NGOs, associations or groups of experts)
@@ -12,11 +18,20 @@
 
 **Expert** (regular user)
 
+* can see all the pieces of legislation (with attached documents) that were sent for consultation to the user group that the user is part of, can see all the comments that were added to that piece of legislation, can see the consolidated form of that piece of legislation and the consolidated form created by the group administrator (if it exists)
+* can add / edit / delete comments to ll the pieces of legislation that were sent for consultation to the user group that the user is part of
+
 ---
 
 **User group administrator**
 
 * is a type of Expert (regular user) and has all the Expert attributes
+* can create a consultation committee for each new piece of legislation that is sent for consultation
+* can assign Experts from within the user group to the committee
+* can assign a person inside the committee to be the one who consolidates the final form of the legislation
+* can read the consolidated form once it is finished and published by the Expert user who created it
+* can create their own version of a consolidated law, using the law & comments as a starting point
+* can send either their own consolidated form or the committee consolidated form to the platform administrator
 
 ---
 
@@ -33,6 +48,7 @@
 * is a type of Expert (regular user) and has all the Expert attributes 
 * this role is assigned by the **User group administrator** and it is tied to one particular consultation process
 * this role can be unassigned by the **User group administrator** and it is tied to one particular consultation process
+* can see the piece 
 
 ---
 
@@ -45,3 +61,4 @@ A Committee can have only one **Expert in charge of law consolidation** at a tim
 Questions that still need answers
 * can a platform administrator cancel a consultation process? If so, what happens? Do the experts still see the piece of legislation? Do they still see the comments? If not, are the comments deleted from the DB?
 * can a platform administrator revoke the possibility of a user group to consult on a piece of legislation? If so, what happens? (see above)
+* what can a consultation committee member do that an Expert can't? 
