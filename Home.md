@@ -8,6 +8,8 @@ This wiki covers the translation between the intention of the application and th
 
 Procedure for launching one piece of legislation in consultation
 
+Procedure for consulting on a piece of legislation
+
 How to use Expert Consultation if your use case is not that of a public institution
 
 How to deploy Expert Consultation
