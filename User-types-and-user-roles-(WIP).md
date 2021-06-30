@@ -26,6 +26,7 @@ Every single type of user can:
 **User group administrator**
 
 * is a type of Expert (regular user) and has all the Expert attributes
+* can assign a consultation deadline to a piece of legislation that was sent for consultation to the user group that they administer
 * can create a consultation committee for each new piece of legislation that is sent for consultation
 * can assign Experts from within the user group to the committee
 * can assign a person inside the committee to be the one who consolidates the final form of the legislation
@@ -48,7 +49,7 @@ Every single type of user can:
 * is a type of Expert (regular user) and has all the Expert attributes 
 * this role is assigned by the **User group administrator** and it is tied to one particular consultation process
 * this role can be unassigned by the **User group administrator** and it is tied to one particular consultation process
-* can see the piece 
+* can create a consolidated form of the piece of legislation after the consultation has ended (the deadline was reached)
 
 ---
 
