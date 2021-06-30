@@ -13,6 +13,7 @@ Every single type of user can:
 * can set the consultation attributes for a piece of legislation (when the consultation starts, when it ends)
 * can assign a piece of legislation to one or more user groups
 * can start the consultation process for a piece of legislation
+* can trigger a password reset for any user on the platform (the password reset e-mail is sent to the respective user's e-mail address)
 
 ---
 
