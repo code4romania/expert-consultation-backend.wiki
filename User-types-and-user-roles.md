@@ -60,7 +60,5 @@ A Committee can have only one **Expert in charge of law consolidation** at a tim
 
 ---
 
-Questions that still need answers
-* can a platform administrator cancel a consultation process? If so, what happens? Do the experts still see the piece of legislation? Do they still see the comments? If not, are the comments deleted from the DB?
-* can a platform administrator revoke the possibility of a user group to consult on a piece of legislation? If so, what happens? (see above)
+**Questions**:
 * what can a consultation committee member do that an Expert can't? 
