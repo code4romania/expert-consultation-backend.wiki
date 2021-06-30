@@ -4,7 +4,7 @@ This wiki covers the translation between the intention of the application and th
 
 [Expert Consultation - a summary](https://github.com/code4romania/expert-consultation-backend/wiki/Expert-Consultation---a-summary)
 
-[User types and user roles WIP](https://github.com/code4romania/expert-consultation-backend/wiki/User-types-and-user-roles-(WIP))
+[User types and user roles]()
 
 Procedure for launching one piece of legislation in consultation
 
