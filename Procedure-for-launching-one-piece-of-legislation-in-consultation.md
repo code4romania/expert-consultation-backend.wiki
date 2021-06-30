@@ -10,10 +10,11 @@ This flow is only accessible for any user that is a **platform administrator**.
 8. Set the date by which you wish to receive all feedback (consolidated forms)
 9. Select all the user groups (NGOs, associations) you wish to consult
 
+---
 
 **Questions**:
 
-can a platform administrator cancel a consultation process? If so, what happens? Do the experts still see the piece of legislation? Do they still see the comments? If not, are the comments deleted from the DB?
+* can a platform administrator cancel a consultation process? If so, what happens? Do the experts still see the piece of legislation? Do they still see the comments? If not, are the comments deleted from the DB?
 * what's the flow for editing the start and end date of the consultation process a) before the consultation starts, b) during the consultation, c) after it has ended (assuming the admin wants to extend the end date of the consultation)
 can a platform administrator revoke the possibility of a user group to consult on a piece of legislation? If so, what happens? 
 * what are the legal constraints for the consultation process? is there a minimum or maximum amount of days allotted for the consultation?
